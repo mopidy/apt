@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 #MISE description="List the files in pool/ and dists/, with size and last change"
-# Write files.csv with the path, size, and last change of each file in
-# static/pool/ and static/dists/.
+# Write files.csv with the path, size, last change, group, and name of each
+# file in static/pool/ and static/dists/. The group of a file in pool/ is its
+# folder, and the group of a file in dists/ is its distribution, such as
+# dists/trixie/. The name is the path in the group.
 #
 # Zola does not copy files without an extension, such as Release and Packages,
 # from content/, so the files are in static/. Zola cannot list the files in
@@ -30,12 +32,21 @@ git log --format='@%cI' --name-status -M \
   ' >"$dates"
 
 {
-  echo "path,size,modified"
+  echo "path,size,modified,group,name"
   cd static
   find pool dists -type f | LC_ALL=C sort | while read -r path; do
     size=$(wc -c <"$path" | tr -d ' ')
     modified=$(awk -F'\t' -v p="$path" '$1 == p { print $2; exit }' "$dates")
-    echo "$path,$size,$modified"
+    case "$path" in
+      dists/*)
+        rest=${path#dists/}
+        group="dists/${rest%%/*}/"
+        ;;
+      *)
+        group="${path%/*}/"
+        ;;
+    esac
+    echo "$path,$size,$modified,$group,${path#"$group"}"
   done
 } >files.csv
 
