@@ -27,6 +27,21 @@
     .file-list li {
       border: 1px solid #eee;
       padding: 0.5em;
+
+      display: flex;
+      flex-flow: row wrap;
+      gap: 1em;
+    }
+    .file-list a {
+      flex: 1;
+    }
+    .file-list .size,
+    .file-list time {
+      color: #666;
+    }
+    .file-list .size {
+      min-width: 7em;
+      text-align: right;
     }
     .file-list li:hover {
       background: #f0f0f0;
@@ -51,7 +66,11 @@
 
   <ul class="file-list">
   {%- for file in files.records %}{% if file[0] is starting_with(pat=prefix) %}
-    <li><a href="/{{ file[0] }}">/{{ file[0] }}</a></li>
+    <li>
+      <a href="/{{ file[0] }}">/{{ file[0] }}</a>
+      <span class="size">{{ file[1] | int | filesizeformat }}</span>
+      <time datetime="{{ file[2] }}">{{ file[2] | date(format="%Y-%m-%d %H:%M") }}</time>
+    </li>
   {%- endif %}{% endfor %}
   </ul>
 

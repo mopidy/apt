@@ -1,14 +1,42 @@
 #!/usr/bin/env bash
-#MISE description="List the files in pool/ and dists/"
-# Write files.csv with the path of each file in static/pool/ and static/dists/.
+#MISE description="List the files in pool/ and dists/, with size and last change"
+# Write files.csv with the path, size, and last change of each file in
+# static/pool/ and static/dists/.
 #
 # Zola does not copy files without an extension, such as Release and Packages,
 # from content/, so the files are in static/. Zola cannot list the files in
 # static/, so the templates read this list with load_data.
+#
+# The last change is the date of the newest commit that added or changed the
+# file. File times do not work, because in CI they are the time of the
+# checkout. A move to static/ without changes does not count, so the files keep
+# their dates from before the move.
 set -euo pipefail
 
+dates=$(mktemp)
+git log --format='@%cI' --name-status -M \
+  -- static/pool static/dists pool dists |
+  awk -F'\t' '
+    /^@/ { date = substr($0, 2); next }
+    NF < 2 { next }
+    {
+      status = substr($1, 1, 1)
+      path = $NF; sub(/^static\//, "", path)
+      # Skip deletions, and moves to static/ without changes.
+      if (status == "D") next
+      if (status == "R" && $1 == "R100" && path == $2) next
+      if (!(path in seen)) { seen[path] = 1; print path "\t" date }
+    }
+  ' >"$dates"
+
 {
-  echo "path"
+  echo "path,size,modified"
   cd static
-  find pool dists -type f | LC_ALL=C sort
+  find pool dists -type f | LC_ALL=C sort | while read -r path; do
+    size=$(wc -c <"$path" | tr -d ' ')
+    modified=$(awk -F'\t' -v p="$path" '$1 == p { print $2; exit }' "$dates")
+    echo "$path,$size,$modified"
+  done
 } >files.csv
+
+rm "$dates"
