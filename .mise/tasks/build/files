@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+#MISE description="List the files in pool/ and dists/"
+# Write files.csv with the path of each file in static/pool/ and static/dists/.
+#
+# Zola does not copy files without an extension, such as Release and Packages,
+# from content/, so the files are in static/. Zola cannot list the files in
+# static/, so the templates read this list with load_data.
+set -euo pipefail
+
+{
+  echo "path"
+  cd static
+  find pool dists -type f | LC_ALL=C sort
+} >files.csv

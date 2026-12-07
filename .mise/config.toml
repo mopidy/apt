@@ -1,20 +1,12 @@
-[env]
-# Install the gems in the repo, not with the gems of other projects.
-BUNDLE_PATH = "{{config_root}}/.bundle/vendor"
-
-[settings]
-idiomatic_version_file_enable_tools = ["ruby"]
-
-[tasks.install]
-description = "Install the gems in Gemfile.lock"
-run = "bundle install"
+[tools]
+zola = "0.23.6"
 
 [tasks.build]
-description = "Build the site into _site/"
-depends = ["install"]
-run = "bundle exec jekyll build --strict_front_matter"
+description = "Build the site into public/"
+depends = ["build:files"]
+run = "zola build"
 
 [tasks.serve]
-description = "Serve the site at http://127.0.0.1:4000/ and rebuild it on changes"
-depends = ["install"]
-run = "bundle exec jekyll serve --strict_front_matter"
+description = "Serve the site at http://127.0.0.1:1111/ and rebuild it on changes"
+depends = ["build:files"]
+run = "zola serve"

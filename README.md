@@ -19,16 +19,19 @@ everything the repository contains:
 
 ## Running locally
 
-You need [mise](https://mise.jdx.dev/). It installs the Ruby version in the
-`Gemfile`. To serve the site at <http://127.0.0.1:4000/>, and rebuild it when
-files change:
+You need [mise](https://mise.jdx.dev/). It installs [Zola](https://www.getzola.org/),
+which builds the site. To serve the site at <http://127.0.0.1:1111/>, and
+rebuild it when files change:
 
 ```sh
 mise trust
 mise run serve
 ```
 
-To build the site into `_site/`, run `mise run build`.
+To build the site into `public/`, run `mise run build`.
+
+The packages and indexes are in `static/pool/` and `static/dists/`. The
+`/pool/` and `/dists/` pages list them.
 
 
 ## Adding or updating packages

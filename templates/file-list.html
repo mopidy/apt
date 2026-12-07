@@ -1,0 +1,65 @@
+{%- set prefix = section.extra.prefix -%}
+{%- set files = load_data(path="files.csv", format="csv") -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ section.title }}</title>
+  <style>
+    body {
+      font-family: monospace;
+    }
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      margin: 2rem auto;
+      max-width: 80em;
+    }
+
+    .file-list {
+      padding: 0;
+      list-style: none;
+    }
+    .file-list li {
+      border: 1px solid #eee;
+      padding: 0.5em;
+    }
+    .file-list li:hover {
+      background: #f0f0f0;
+    }
+
+    footer {
+      margin-top: 2rem;
+
+      display: flex;
+      flex-flow: row wrap;
+      justify-content: flex-start;
+    }
+    footer a {
+      padding: 1em;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>{{ section.title }}</h1>
+
+  <ul class="file-list">
+  {%- for file in files.records %}{% if file[0] is starting_with(pat=prefix) %}
+    <li><a href="/{{ file[0] }}">/{{ file[0] }}</a></li>
+  {%- endif %}{% endfor %}
+  </ul>
+
+  <footer>
+    <a href="/dists/">/dists/</a>
+    <a href="/pool/">/pool/</a>
+  </footer>
+</div>
+
+</body>
+</html>
