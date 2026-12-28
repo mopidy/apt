@@ -43,10 +43,24 @@ The packages and indexes are in `static/pool/` and `static/dists/`. The
    and debian tarballs) to this repo in the `reprepro/incoming/$dist/`
    directory, where `$dist` is e.g. `bookworm`.
 
-3. From the root of the repo, run `reprepro -b reprepro processincoming $dist`,
-   where `$dist` is e.g. `bookworm`.
+3. Run `mise run reprepro processincoming $dist`, where `$dist` is e.g.
+   `bookworm`. This signs the archive, see [Signing key](#signing-key).
 
 4. Commit the changes to Git, and push to GitHub to make the changes public.
+
+
+## Signing key
+
+The archive is signed with the key
+`9E36464A7C030945EEB7632878FD980E271D2943`. The private key is in the Mopidy
+1Password account, in the document `mopidy-archive-signing-key` in the vault
+`apt.mopidy.com`.
+
+`mise run reprepro` runs `reprepro` with the arguments that you give it. It gets
+the key from 1Password with the
+[1Password CLI](https://developer.1password.com/docs/cli/), and imports it into a
+temporary keyring in `$XDG_RUNTIME_DIR`. It deletes the keyring when `reprepro`
+stops.
 
 
 ## Deploying changes

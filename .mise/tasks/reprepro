@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+#MISE description="Run reprepro with the archive signing key from 1Password"
+# Import the signing key into a temporary keyring in memory, and delete the
+# keyring when reprepro stops. The key is never in the regular keyring.
+set -euo pipefail
+
+GNUPGHOME=$(mktemp -d "${XDG_RUNTIME_DIR:?}/apt-gpg.XXXXXX")
+export GNUPGHOME
+trap 'gpgconf --kill all; rm -rf "$GNUPGHOME"' EXIT
+
+op document get mopidy-archive-signing-key \
+  --account mopidy.1password.com --vault apt.mopidy.com |
+  gpg --batch --quiet --import
+
+reprepro -b reprepro "$@"
