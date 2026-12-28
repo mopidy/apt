@@ -2,7 +2,7 @@ Format: 3.0 (quilt)
 Source: mopidy-dleyna
 Binary: mopidy-dleyna
 Architecture: all
-Version: 3.0.0-1
+Version: 3.0.1-1
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
 Uploaders:  Stein Magnus Jodal <jodal@debian.org>,
 Homepage: https://github.com/tkem/mopidy-dleyna
@@ -14,11 +14,11 @@ Build-Depends: debhelper-compat (= 13), dh-sequence-python3, mopidy (>= 4.0.0), 
 Package-List:
  mopidy-dleyna deb sound optional arch=all
 Checksums-Sha1:
- 3f969f27a581363c1c226d923775732e34b0ffe3 20068 mopidy-dleyna_3.0.0.orig.tar.gz
- 0ca2593ff72511c493b5984eb997a09e6b4edd06 3532 mopidy-dleyna_3.0.0-1.debian.tar.xz
+ e5d8e3af3280c5f1ad1247d6e065b6fca44dbc53 20775 mopidy-dleyna_3.0.1.orig.tar.gz
+ a4a7166a273816a82d7773cc5f868a55d4c0e4d0 3516 mopidy-dleyna_3.0.1-1.debian.tar.xz
 Checksums-Sha256:
- ac2362bd74dd20f620f8a94873d7802da8cc5f7a36b5f3ef36467ba28a013b13 20068 mopidy-dleyna_3.0.0.orig.tar.gz
- 0ae5df3b35b50b578c1794bdd22f21d5cf8c1d072ef44c4bc73516f84b6c4012 3532 mopidy-dleyna_3.0.0-1.debian.tar.xz
+ 93339be9e56f0943a564bd3036331518ead2c2046610562aee958b43bac3aa55 20775 mopidy-dleyna_3.0.1.orig.tar.gz
+ c3d823c8836a6aec51d926a75100845f06382792cb0cad01414e62139305e2e2 3516 mopidy-dleyna_3.0.1-1.debian.tar.xz
 Files:
- d43d9cee639c22918af38cf5b9279831 20068 mopidy-dleyna_3.0.0.orig.tar.gz
- 1d925c0380b2515b12bab03aec4ca108 3532 mopidy-dleyna_3.0.0-1.debian.tar.xz
+ 34ad352a9030d8a8e5ac27c9e9aa7f30 20775 mopidy-dleyna_3.0.1.orig.tar.gz
+ ff2f7cc42b501f8d8b408f0e5a4adcf6 3516 mopidy-dleyna_3.0.1-1.debian.tar.xz
