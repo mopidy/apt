@@ -2,7 +2,7 @@ Format: 3.0 (quilt)
 Source: mopidy-internetarchive
 Binary: mopidy-internetarchive
 Architecture: all
-Version: 4.0.1-1
+Version: 4.0.2-1
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
 Uploaders:  Stein Magnus Jodal <jodal@debian.org>,
 Homepage: https://github.com/tkem/mopidy-internetarchive
@@ -14,11 +14,11 @@ Build-Depends: debhelper-compat (= 13), dh-sequence-python3, mopidy (>= 4.0.0), 
 Package-List:
  mopidy-internetarchive deb sound optional arch=all
 Checksums-Sha1:
- 43694b249e692f59590142ec8a39da515de433d7 21669 mopidy-internetarchive_4.0.1.orig.tar.gz
- 263441eae8e4d0df0ae5af8b97e2b1ab487248f9 2848 mopidy-internetarchive_4.0.1-1.debian.tar.xz
+ feafee78ace208b5b91518e1359431e9d0b632c8 22318 mopidy-internetarchive_4.0.2.orig.tar.gz
+ 8171b6ab417296c1965546abbdd64d47dd9b18f8 2844 mopidy-internetarchive_4.0.2-1.debian.tar.xz
 Checksums-Sha256:
- 9d0491b5432ec49452abeeb053314df71852a78022c074a66a5aaeff2a15dc1b 21669 mopidy-internetarchive_4.0.1.orig.tar.gz
- 063d2230a8373273e91d8dd6a4c086ff3191b710afb11a400f9f8878cb2d38ba 2848 mopidy-internetarchive_4.0.1-1.debian.tar.xz
+ a3f781497aa8129c76d866d63de6a48c8f28269ea04f4f89d9d7361213780137 22318 mopidy-internetarchive_4.0.2.orig.tar.gz
+ 1a819b7d5d35cd0762fd620a7a3c217b06660c57d30ea3e151c5ced182f7b303 2844 mopidy-internetarchive_4.0.2-1.debian.tar.xz
 Files:
- 138eb64cc9be883e29f914aecac3512f 21669 mopidy-internetarchive_4.0.1.orig.tar.gz
- d2c0adc0e1a62be42ea0f232d86a5d95 2848 mopidy-internetarchive_4.0.1-1.debian.tar.xz
+ 3d77d5ce124c963a3bc443bab9e743eb 22318 mopidy-internetarchive_4.0.2.orig.tar.gz
+ 5703f27d5574dd81cd59a8b05ed2c07a 2844 mopidy-internetarchive_4.0.2-1.debian.tar.xz

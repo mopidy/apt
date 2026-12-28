@@ -184,7 +184,7 @@ Description: Mopidy extension for playing music from Digital Media Servers
  dLeyna D-Bus interface.
 
 Package: mopidy-internetarchive
-Version: 4.0.1-1
+Version: 4.0.2-1
 Architecture: all
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
 Installed-Size: 60
@@ -192,11 +192,11 @@ Depends: mopidy (>= 4.0.0), python3-cachetools, python3-pykka (>= 4.1), python3-
 Homepage: https://github.com/tkem/mopidy-internetarchive
 Priority: optional
 Section: sound
-Filename: pool/main/m/mopidy-internetarchive/mopidy-internetarchive_4.0.1-1_all.deb
-Size: 12484
-SHA256: e3d35a492c0d1f66a02341669f99251498a61ca05d7e41b654654d209518424a
-SHA1: cd462e781d0e8630fe2ee96b8918dc5a624cd2f3
-MD5sum: ca8d406997ae4fedf121ffc6f4c0772b
+Filename: pool/main/m/mopidy-internetarchive/mopidy-internetarchive_4.0.2-1_all.deb
+Size: 12620
+SHA256: 2e428bc43fe481aeb6fd88bf81d8d473af4bd6b282e22f0c09b62a2102ec9cac
+SHA1: fdbd670089219e7054fb3945284bdb1ac72708ec
+MD5sum: 7018a88d565577b32b0fd6034d436479
 Description: Mopidy extension for playing music from the Internet Archive
  Mopidy is a music server. It plays audio files, playlists, and internet radio
  streams, and extensions add more music sources and frontends.
