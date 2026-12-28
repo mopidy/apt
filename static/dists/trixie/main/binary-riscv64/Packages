@@ -293,7 +293,7 @@ Description: Mopidy extension for searching and browsing podcasts
  one level.
 
 Package: mopidy-podcast-itunes
-Version: 4.0.0-1
+Version: 4.0.1-1
 Architecture: all
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
 Installed-Size: 51
@@ -301,11 +301,11 @@ Depends: mopidy (>= 4.0.0), mopidy-podcast (>= 4.0.0), python3-pykka (>= 4.1), p
 Homepage: https://github.com/tkem/mopidy-podcast-itunes
 Priority: optional
 Section: sound
-Filename: pool/main/m/mopidy-podcast-itunes/mopidy-podcast-itunes_4.0.0-1_all.deb
-Size: 10324
-SHA256: 1b6b4617e3cf4f6178f6412d4ebc6d9c98371fb88b3e6eb23dc97b87e92119cd
-SHA1: 27bdc9e32612c4e24b80cb3a5dd0ed16c3a55b8e
-MD5sum: 314579405ebcecd29bfe53727e73071e
+Filename: pool/main/m/mopidy-podcast-itunes/mopidy-podcast-itunes_4.0.1-1_all.deb
+Size: 10464
+SHA256: 0fafee07b199f7f6aab9e784306bed3c76431fb3f7124ac01d5c61fd09166404
+SHA1: 14fe769cde3789d2398803bec4d3105146d0acad
+MD5sum: 569c3986ad4dfa60aad0f2cbe5e77f7f
 Description: Mopidy extension for searching and browsing iTunes podcasts
  Mopidy is a music server. It plays audio files, playlists, and internet radio
  streams, and extensions add more music sources and frontends.
