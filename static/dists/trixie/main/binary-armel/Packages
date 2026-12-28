@@ -177,21 +177,21 @@ Description: Mopidy extension for controlling playback through MPRIS
  desktop environment or a media key can control playback.
 
 Package: mopidy-podcast
-Version: 4.0.0-1
+Version: 4.0.1-1
 Architecture: all
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
-Installed-Size: 132
+Installed-Size: 133
 Depends: mopidy (>= 4.0.0), python3-cachetools, python3-pykka (>= 4.1), python3-uritools, python3:any, libjs-sphinxdoc (>= 8.1)
 Breaks: mopidy-podcast-gpodder (<< 2.0)
 Built-Using: sphinx (= 8.1.3-5)
 Homepage: https://github.com/tkem/mopidy-podcast
 Priority: optional
 Section: sound
-Filename: pool/main/m/mopidy-podcast/mopidy-podcast_4.0.0-1_all.deb
-Size: 22548
-SHA256: 808499ea6ac981b32eebe1d278c7622a5e9181f671095cb97de70c44bba167b7
-SHA1: 843edc5382c4311ab402451ea3314c44073b7ae7
-MD5sum: 018730a21a44b27a8fd9998e41cdf9bc
+Filename: pool/main/m/mopidy-podcast/mopidy-podcast_4.0.1-1_all.deb
+Size: 22644
+SHA256: 734dcf60f099791783d630c1451b1e8cf9736934bdb06ccf7aacf89d450f7002
+SHA1: 0127e12167f7f86721527cdca28f7c8caec3b6e8
+MD5sum: bae0cc90d40979d7a7d7b4ee5fa60f8c
 Description: Mopidy extension for searching and browsing podcasts
  Mopidy is a music server. It plays audio files, playlists, and internet radio
  streams, and extensions add more music sources and frontends.

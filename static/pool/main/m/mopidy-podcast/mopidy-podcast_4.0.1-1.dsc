@@ -2,7 +2,7 @@ Format: 3.0 (quilt)
 Source: mopidy-podcast
 Binary: mopidy-podcast
 Architecture: all
-Version: 4.0.0-1
+Version: 4.0.1-1
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
 Uploaders:  Stein Magnus Jodal <jodal@debian.org>,
 Homepage: https://github.com/tkem/mopidy-podcast
@@ -14,11 +14,11 @@ Build-Depends: debhelper-compat (= 13), dh-sequence-python3, mopidy (>= 4.0.0), 
 Package-List:
  mopidy-podcast deb sound optional arch=all
 Checksums-Sha1:
- 6c2c0b68f39677b0cd78a87de6ab38979fa308c4 19928 mopidy-podcast_4.0.0.orig.tar.gz
- 9e003fad2a022b4868ebc6737f0788735416332d 3760 mopidy-podcast_4.0.0-1.debian.tar.xz
+ a3060f2f67d9e24d2f40c6de8b484977e1221a52 20827 mopidy-podcast_4.0.1.orig.tar.gz
+ 4d8e614917aa209e8bc88ac3a336839169e4a74a 3744 mopidy-podcast_4.0.1-1.debian.tar.xz
 Checksums-Sha256:
- 12714c12125e56386bc0e02981e53dd96cd8646ada0454c09ed994b1ce36dfea 19928 mopidy-podcast_4.0.0.orig.tar.gz
- 2d83a06dbccb07843748d190fab85d935e1d920fb729fca4601ebc5920f8d62e 3760 mopidy-podcast_4.0.0-1.debian.tar.xz
+ 8583412be78b98e11d261533b13fe614085c119be946e2e396b3e519cd096316 20827 mopidy-podcast_4.0.1.orig.tar.gz
+ a283fde55660e131c3068d25a41f4f64a473b0aac74566a3bbce4c1cdb89eb9c 3744 mopidy-podcast_4.0.1-1.debian.tar.xz
 Files:
- 378a091709227ff12cc29d51eee69f54 19928 mopidy-podcast_4.0.0.orig.tar.gz
- e5a31f61038db7ff4476007957c41d23 3760 mopidy-podcast_4.0.0-1.debian.tar.xz
+ 2f00af94338b80cfa22b9119956e5139 20827 mopidy-podcast_4.0.1.orig.tar.gz
+ ab1d47b501e2a72b59dcf870c6d5b3c1 3744 mopidy-podcast_4.0.1-1.debian.tar.xz
