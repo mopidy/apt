@@ -140,20 +140,20 @@ Description: Mopidy extension for volume control via ALSA
  then changes, instead of the volume inside Mopidy.
 
 Package: mopidy-beets
-Version: 5.0.0-1
+Version: 5.1.0-1
 Architecture: all
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
-Installed-Size: 68
-Depends: mopidy (>= 4.0.0), python3-pykka (>= 4.1), python3-requests, python3:any
+Installed-Size: 72
+Depends: mopidy (>= 4.0.0), python3-httpx, python3-pykka (>= 4.1), python3:any
 Suggests: beets
 Homepage: https://github.com/mopidy/mopidy-beets
 Priority: optional
 Section: sound
-Filename: pool/main/m/mopidy-beets/mopidy-beets_5.0.0-1_all.deb
-Size: 16364
-SHA256: 81d99e95aed09d982f2e91cd849d097619efa146d38e3edd27a7feecdc2a520a
-SHA1: fbde0b452619f324cdbb1fe0f9330972ba4d8a06
-MD5sum: ce4ed9203b78fde0ca66de2d0101ec94
+Filename: pool/main/m/mopidy-beets/mopidy-beets_5.1.0-1_all.deb
+Size: 14716
+SHA256: 46d826422dd41e4cb252babf1aa3bbc3c69504bd9d48cd31a0fc0a08729ff8db
+SHA1: b86bbd107e45aa4edf63cdb09f6d23f28b84478b
+MD5sum: 02f40114c649122ee0d8e4518bfae67a
 Description: Mopidy extension for playing music from Beets' web plugin
  Mopidy is a music server. It plays audio files, playlists, and internet radio
  streams, and extensions add more music sources and frontends.
