@@ -1,18 +1,18 @@
 Package: mopidy
-Version: 4.0.5-1
+Version: 4.0.6-1
 Architecture: all
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
-Installed-Size: 531
+Installed-Size: 537
 Depends: debconf, gir1.2-gst-plugins-base-1.0, gir1.2-gstreamer-1.0, gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly, python3-gst-1.0, debconf (>= 0.5) | debconf-2.0, systemd | systemd-standalone-sysusers | systemd-sysusers, python3-cyclopts, python3-gi, python3-httpx, python3-platformdirs, python3-pydantic, python3-pykka, python3-rich, python3-tornado, python3:any
 Recommends: gstreamer1.0-alsa, gstreamer1.0-pulseaudio, gstreamer1.0-tools
 Homepage: https://mopidy.com/
 Priority: optional
 Section: sound
-Filename: pool/main/m/mopidy/mopidy_4.0.5-1_all.deb
-Size: 107884
-SHA256: 7e6217ea86d2e5d93b483fd20c144e4672caf1bbf33193c999503b8ae6e91bb2
-SHA1: acb625a264af8152711c288cabddb12acfbd1301
-MD5sum: 26dbb109e06416678f2cabdfad7a0198
+Filename: pool/main/m/mopidy/mopidy_4.0.6-1_all.deb
+Size: 109208
+SHA256: 84cb2f5829e660808500a388869a71d158b510cb915c17af6139c9aa283bbf67
+SHA1: 4ac6be87927d3b37d8e9d37396330ec1943194ae
+MD5sum: 40288d08ee87b437d84540bc16dbd596
 Description: extensible music server
  Mopidy is a music server. It runs in the background, or in a terminal, and
  plays audio through the sound hardware of the machine it runs on. Out of the

@@ -2,7 +2,7 @@ Format: 3.0 (quilt)
 Source: mopidy
 Binary: mopidy
 Architecture: all
-Version: 4.0.5-1
+Version: 4.0.6-1
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
 Uploaders:  Stein Magnus Jodal <jodal@debian.org>, MichaIng <micha@dietpi.com>,
 Homepage: https://mopidy.com/
@@ -14,11 +14,11 @@ Build-Depends: debhelper-compat (= 13), dh-sequence-cruft, dh-sequence-installsy
 Package-List:
  mopidy deb sound optional arch=all
 Checksums-Sha1:
- b4afad23e43fa3f78db8170d161586c28c9c6ab9 528383 mopidy_4.0.5.orig.tar.gz
- 06da67c785163a9becb0a7aa8aa70c466d6e713d 20952 mopidy_4.0.5-1.debian.tar.xz
+ b6ef9cfa259f82af85b03912ea601958d19d69a1 530940 mopidy_4.0.6.orig.tar.gz
+ 9a9276c4ab50cf1b44fee8beb6ed2fb5195609f3 21108 mopidy_4.0.6-1.debian.tar.xz
 Checksums-Sha256:
- 8ee57d41dc90923ddbf10d289bbbba8fd589da09f59e9f2c2162d5dc3b4e1328 528383 mopidy_4.0.5.orig.tar.gz
- 069d9f731df0f70cd6ac6c0984af05b26f9735227057eae6c538f5e677146d4b 20952 mopidy_4.0.5-1.debian.tar.xz
+ 863b70bdc6661e375a085fc13bcda4ca8374b8812cfc8f55134f50e208f82614 530940 mopidy_4.0.6.orig.tar.gz
+ 2c65dbad8341d44dab49e3fd1ba2e757f4297c537063f057382d967a5858896c 21108 mopidy_4.0.6-1.debian.tar.xz
 Files:
- 29f303d482ab0d53db3b047deecf7203 528383 mopidy_4.0.5.orig.tar.gz
- c238c44e11e7bfef8444c6d45fd0bf58 20952 mopidy_4.0.5-1.debian.tar.xz
+ 640a2ecbfe51a12486c7d782deada571 530940 mopidy_4.0.6.orig.tar.gz
+ e5436ff69a32b9f36896fd1aa5f58281 21108 mopidy_4.0.6-1.debian.tar.xz
